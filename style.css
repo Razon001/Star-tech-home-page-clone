@@ -1,0 +1,481 @@
+* {
+    margin: 0;
+    font-family: arial;
+    border: border-box;
+}
+
+/* navigation bar starts here */
+
+.navbar {
+    height: 82px;
+    background-color: #081621;
+    color: white;
+    display: flex;
+    align-items: center;   
+    justify-content: center;
+}
+.nav-logo{
+    height: 52px;
+    width: 160px;
+
+}
+
+/* ->> Navbar first pannel start<<-  */
+/* box 1*/
+.logo {
+    height: 50px;
+    width: 100%;
+    background-image: url(picture/startechlogo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.border {
+    border: 1.5px solid transparent;
+}
+.border:hover {
+    border: 1.5px solid white;
+}
+.nav-adress {
+    height: 50px;
+    width: 112px;
+
+}
+
+/*box 2*/
+.adress-first {
+    font-size: .87rem;
+    color: #cccccc;
+    margin-left: 15px;
+}
+.adress-second {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-left: 3px;
+}
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+/* box 3*/
+.nav-search {
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 3px;
+}
+
+#searchbar {
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+
+}
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    background-color: white;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    color: #0f1111;
+    
+}
+.nav-search:hover {
+    border: 2px solid orange;
+}
+
+/* box 4*/
+.offer-logo{
+    font-size: 20px;
+    color: red;
+    margin-left: 15px;
+}
+
+.offer{
+    
+
+    width: 65px;
+    margin-left: 15px;
+    margin-right: 15px;
+    
+}
+
+span {
+    font-size: 1rem;
+    font-weight: 700;
+    
+}
+.nav-second {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #838383;
+   
+}
+.gadet-logo{
+    font-size: 20px;
+    margin-left: 15px;
+    animation: glogo;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+@keyframes glogo{
+    0% {
+        color:black;
+
+    }
+    25% {
+        color: #580c1f;
+    }
+    50% {
+        color: red;
+    }
+    75% {
+        color: gray;
+    }
+    100%{
+        color: white;
+    }
+}
+.gadget{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+.account-logo{
+    font-size: 20px;
+    color: red;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+/*box 6*/
+.pc-builder{
+    background-color: #296fca;
+    height: 42px;
+    width: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+    border-radius: 3px;
+}
+.compare {
+    height: 60px;
+    width: 60px;
+    position: fixed;
+    color: white;
+    background-color: #081621;
+    border-radius: 5px;
+    align-content: center;
+    font-size: 10px;
+    text-align: center;
+    margin: 620px 20px 90px 1840px;
+}
+.compare i 
+{
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.Cart {
+    height: 60px;
+    width: 60px;
+    position: fixed;
+    color: white;
+    background-color: #081621;
+    border-radius: 5px;
+    align-content: center;
+    font-size: 10px;
+    text-align: center;
+    margin: 690px 20px 90px 1840px;
+}
+.Cart i 
+{
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+/* ->> Navbar first pannel end<<-  */
+
+
+ /* ->> Navbar second pannel start<<-  */
+.pannel {
+    height: 40px;
+    width: 100%;
+    background-color: #ffffff;
+    color: #222222;
+    font-weight: 800px;
+    display: flex;
+    align-items: center;  
+    justify-content: space-evenly; 
+}
+.pannel-opps p{
+    display: inline;
+    font-weight: bold;
+    color: #222222;
+    font-size: .85rem;
+    margin: 0px 10px 0px 10px;
+
+}
+
+/* ->> Navbar second pannel end<<-  */
+
+/* navigation bar ends here */
+
+
+
+/* Main section starts here */
+
+/* hero section starts here */
+
+.main{
+
+    background-color: #f2f4f8;
+    background-size: cover;
+    height: 1280px;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    
+}
+.main-back{
+    height: 490px;
+    width: 960px;
+    background-image: url(picture/gadget.webp);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 25px;
+    background-size: cover;
+    
+}
+.main-side1 {
+    height: 230px;
+    width: 270px;
+    background-color: #ffe8a1;
+    padding: 25px 30px 25px 30px;
+    
+
+
+}
+.main-side1 input {
+    width: 230px;
+    height: 42px;
+    border-radius: 3px;
+    border: none;
+    padding: 5px 15px 5px 15px;
+    margin-top: 20px;
+}
+.main-sides{
+    display: flex;
+
+    
+}
+.up {
+    font-size: 16px;
+    font-weight: 700;
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+.down {
+    font-size: 14px;
+    font-weight: 200;
+    color: #838383;
+    display: flex;
+    justify-content: center;
+}
+.main-side2 {
+    height: 190px;
+    width: 300px;
+    background-image: url(picture/shape.webp);
+    margin-top: 15px;
+    background-size: cover;
+    
+}
+button {
+    background-color: transparent;
+    border:2px black solid;
+    height: 42px;
+    width: 270px;
+    margin-top: 15px;
+}
+button:hover{
+    background-color: blue;
+    color: #f2f4f8;
+}
+
+
+/* main feature box start here */
+
+.boxes {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    
+
+}
+.box {
+    height: 40px;
+    width: 300px;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 30px;
+    border-radius: 3px;
+    font-weight: 700;
+    display: flex;
+
+  
+}
+
+.box p{
+    font-size: 14px;
+    color: #838383;
+   display: flex;
+}
+.box i{
+    font-size: 20px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #f04924;
+    color: white;
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+    margin-left: 10px;
+    justify-content: center;
+    
+}
+/* main feature box end here */
+
+.hero-message {
+    background-color: white;
+    color: black;
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .85rem;
+    margin-bottom: 25px;
+}
+
+.hero-message a {
+    
+    color: #007185;
+}
+
+.feature{
+    color: black;
+    height: 26px;
+    align-items: center;
+    justify-items: center;
+}
+.features {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.get-product {
+    font-size: 15px;
+}
+
+/* second feature box start here */
+.sec-box {
+    width: 1300px;
+    display: flex;
+    margin-top: 50px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+.sbox{
+    height: 150px;
+    width: 11.5%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    justify-items: center;
+    
+}
+.sbox i {
+    font-size: 90px;
+    color: #878787;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    padding:15px 0px 15px 0px;
+}
+
+/* second feature end start here */
+
+/* hero section ends here */
+
+
+
+/* Main section ends here */
+
+/* Footer section starts here */
+
+
+
+.footer{
+    margin-top: 15px;
+}
+.foot-pannel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.foot-pannel2{
+    background-color: #222f3d;
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-pannel3{
+    background-color: #222f3d;
+    height: 70px;
+    border-top: 0.5px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    
+    background-image: url(picture/startechlogo.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 50px;
+    width: 100px;
+}

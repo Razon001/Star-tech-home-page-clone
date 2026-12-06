@@ -9,3 +9,5 @@ Applied responsive design principles for different screen sizes.
 Improved CSS structure using semantic HTML elements.
 
 Technologies Used: HTML5, CSS3
+
+Basic creations 
